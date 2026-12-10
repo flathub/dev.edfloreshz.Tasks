@@ -43,7 +43,7 @@
         {
           "type": "git",
           "url": "https://github.com/edfloreshz/tasks.git",
-          "commit": "121ae5f070c62dc3ee2dfdea7b68851fee9ad4d0"
+          "commit": "f520b422a034094c5f0348fe44498c0749c971e8"
         },
         "cargo-sources.json"
       ]
