@@ -10,7 +10,7 @@
   ],
   "command": "tasks",
   "finish-args": [
-    "--share-if=ipc:!has-wayland",
+    "--share=ipc",
     "--share=network",
     "--socket=wayland",
     "--socket=fallback-x11",
